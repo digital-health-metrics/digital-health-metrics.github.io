@@ -3,7 +3,7 @@
 // the vendored content (`#lib/server/content.js` locales()) — this module
 // only supplies how to label/order codes that content already declared.
 //
-// Exactly 53 locales are published by this site. The content monorepo also
+// Exactly 142 locales are published by this site. The content monorepo also
 // authors in `en-gb-oxendict`, an internal, unpublished locale used to draft
 // content before it is translated out to the locales below — it is
 // deliberately absent here, from i18n.js, and from scripts/sync-content.mjs,
@@ -107,7 +107,6 @@ export const LOCALE_LABELS = {
 	'tl-001': 'Tagalog',
 	'wuu-001': '吴语',
 	'yue-001': '粵語',
-	'bh-001': 'भोजपुरी',
 	'nb-001': 'Norsk bokmål',
 	'nb-no': 'Norsk bokmål - Norge',
 	'pl-001': 'Polski',
@@ -142,7 +141,18 @@ export const LOCALE_LABELS = {
 	'km-kh': 'ភាសាខ្មែរ - កម្ពុជា',
 	'pa-001': 'ਪੰਜਾਬੀ',
 	'bho-in': 'भोजपुरी - भारत',
-	'bho-001': 'भोजपुरी'
+	'bho-001': 'भोजपुरी',
+	'fa-ir': 'فارسی - ایران',
+	'gu-in': 'ગુજરાતી - ભારત',
+	'ha-ng': 'Hausa - Najeriya',
+	'kn-in': 'ಕನ್ನಡ - ಭಾರತ',
+	'mr-in': 'मराठी - भारत',
+	'pcm-ng': 'Naijá - Naijiria',
+	'ta-in': 'தமிழ் - இந்தியா',
+	'te-in': 'తెలుగు - భారతదేశం',
+	'tl-ph': 'Tagalog - Pilipinas',
+	'wuu-cn': '吴语 - 中国',
+	'yue-hk': '粵語 - 香港'
 };
 
 export const DEFAULT_LOCALE = 'en-gb';
@@ -154,7 +164,7 @@ export const DEFAULT_LOCALE = 'en-gb';
  * padding-inline-start, etc.), so it flips correctly once `dir` is actually
  * set; nothing else needs to change per RTL locale.
  */
-export const RTL_LOCALES = new Set(['ar-001', 'ar-eg', 'ar-dz', 'ur-pk', 'ur-001', 'fa-001', 'he-001']);
+export const RTL_LOCALES = new Set(['ar-001', 'ar-eg', 'ar-dz', 'ur-pk', 'ur-001', 'fa-001', 'he-001', 'fa-ir']);
 
 export function localeLabel(code) {
 	return LOCALE_LABELS[code] ?? code;

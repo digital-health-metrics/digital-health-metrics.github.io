@@ -349,10 +349,6 @@ export const HERO = {
   "tagline": "數碼健康指標嘅定義、示例同陷阱。",
   "translations": "翻譯："
  },
- "bh-001": {
-  "tagline": "डिजिटल स्वास्थ्य मीट्रिक के परिभाषा, उदाहरण, आ आम गलती।",
-  "translations": "अनुवाद: "
- },
  "bg-001": {
   "tagline": "Дефиниции на показатели за цифровото здраве, примери и клопки.",
   "translations": "Преводи: "
@@ -532,6 +528,50 @@ export const HERO = {
  "bho-001": {
   "tagline": "डिजिटल स्वास्थ्य मीट्रिक के परिभाषा, उदाहरण, आ आम गलती।",
   "translations": "अनुवाद: "
+ },
+ "fa-ir": {
+  "tagline": "تعریف سنجه‌های سلامت دیجیتال، مثال‌ها و اشتباهات رایج.",
+  "translations": "ترجمه‌ها: "
+ },
+ "gu-in": {
+  "tagline": "ડિજિટલ હેલ્થ મેટ્રિકની વ્યાખ્યાઓ, ઉદાહરણો અને સામાન્ય ભૂલો.",
+  "translations": "અનુવાદો: "
+ },
+ "ha-ng": {
+  "tagline": "Ma'anonin ma'aunin lafiyar dijital, misalai, da kura-kurai.",
+  "translations": "Fassarori: "
+ },
+ "kn-in": {
+  "tagline": "ಡಿಜಿಟಲ್ ಆರೋಗ್ಯ ಮಾಪನ ವ್ಯಾಖ್ಯಾನಗಳು, ಉದಾಹರಣೆಗಳು ಮತ್ತು ಎಡವಟ್ಟುಗಳು.",
+  "translations": "ಅನುವಾದಗಳು: "
+ },
+ "mr-in": {
+  "tagline": "डिजिटल आरोग्य मेट्रिक व्याख्या, उदाहरणे आणि सामान्य चुका.",
+  "translations": "भाषांतरे: "
+ },
+ "pcm-ng": {
+  "tagline": "Definition, example, and pitfalls of digital health metric.",
+  "translations": "Translations: "
+ },
+ "ta-in": {
+  "tagline": "டிஜிட்டல் சுகாதார அளவீட்டு வரையறைகள், எடுத்துக்காட்டுகள், பொதுவான தவறுகள்.",
+  "translations": "மொழிபெயர்ப்புகள்: "
+ },
+ "te-in": {
+  "tagline": "డిజిటల్ హెల్త్ మెట్రిక్ నిర్వచనాలు, ఉదాహరణలు, మరియు సాధారణ తప్పులు.",
+  "translations": "అనువాదాలు: "
+ },
+ "tl-ph": {
+  "tagline": "Mga depinisyon ng sukatan sa digital health, mga halimbawa, at mga patibong.",
+  "translations": "Mga salin: "
+ },
+ "wuu-cn": {
+  "tagline": "数字健康指标个定义、实例搭常见误区。",
+  "translations": "翻译："
+ },
+ "yue-hk": {
+  "tagline": "數碼健康指標嘅定義、示例同陷阱。",
+  "translations": "翻譯："
  }
 };
 
@@ -634,7 +674,6 @@ export const ENDONYMS = {
  "tl-001": "Tagalog",
  "wuu-001": "吴语",
  "yue-001": "粵語",
- "bh-001": "भोजपुरी",
  "nb-001": "Norsk bokmål",
  "nb-no": "Norsk bokmål - Norge",
  "pl-001": "Polski",
@@ -669,5 +708,16 @@ export const ENDONYMS = {
  "km-kh": "ភាសាខ្មែរ - កម្ពុជា",
  "pa-001": "ਪੰਜਾਬੀ",
  "bho-in": "भोजपुरी (भारत)",
- "bho-001": "भोजपुरी"
+ "bho-001": "भोजपुरी",
+ "fa-ir": "فارسی (ایران)",
+ "gu-in": "ગુજરાતી (ભારત)",
+ "ha-ng": "Hausa (Najeriya)",
+ "kn-in": "ಕನ್ನಡ (ಭಾರತ)",
+ "mr-in": "मराठी (भारत)",
+ "pcm-ng": "Naijá (Naijiria)",
+ "ta-in": "தமிழ் (இந்தியா)",
+ "te-in": "తెలుగు (భారతదేశం)",
+ "tl-ph": "Tagalog (Pilipinas)",
+ "wuu-cn": "吴语（中国）",
+ "yue-hk": "粵語（香港）"
 };

@@ -11,7 +11,7 @@
 // That peer-id is how the site resolves "the same page in another locale" for
 // the locale switcher, without needing a central manifest.
 //
-// Only the site's 32 PUBLIC locales are synced (see $lib/locales.js). The
+// Only the site's 142 PUBLIC locales are synced (see $lib/locales.js). The
 // content monorepo also carries `en-gb-oxendict`, an internal, unpublished
 // authoring locale used to draft content before it is translated out to the
 // public locales below — it is deliberately never copied into content/, so it
@@ -116,7 +116,6 @@ const PUBLIC_LOCALES = [
 	'tl-001',
 	'wuu-001',
 	'yue-001',
-	'bh-001',
 	'nb-001',
 	'nb-no',
 	'pl-001',
@@ -151,7 +150,18 @@ const PUBLIC_LOCALES = [
 	'km-kh',
 	'pa-001',
 	'bho-in',
-	'bho-001'
+	'bho-001',
+	'fa-ir',
+	'gu-in',
+	'ha-ng',
+	'kn-in',
+	'mr-in',
+	'pcm-ng',
+	'ta-in',
+	'te-in',
+	'tl-ph',
+	'wuu-cn',
+	'yue-hk'
 ];
 
 import { cp, mkdir, rm, readdir, readFile, writeFile } from 'node:fs/promises';

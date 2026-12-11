@@ -588,12 +588,6 @@
       "direction": "ltr"
     },
     {
-      "code": "bh-001",
-      "label": "भोजपुरी",
-      "url": "https://digital-health-metrics.github.io/bh-001/",
-      "direction": "ltr"
-    },
-    {
       "code": "nb-001",
       "label": "Norsk bokmål",
       "url": "https://digital-health-metrics.github.io/nb-001/",
@@ -801,6 +795,72 @@
       "code": "bho-001",
       "label": "भोजपुरी",
       "url": "https://digital-health-metrics.github.io/bho-001/",
+      "direction": "ltr"
+    },
+    {
+      "code": "fa-ir",
+      "label": "فارسی - ایران",
+      "url": "https://digital-health-metrics.github.io/fa-ir/",
+      "direction": "rtl"
+    },
+    {
+      "code": "gu-in",
+      "label": "ગુજરાતી - ભારત",
+      "url": "https://digital-health-metrics.github.io/gu-in/",
+      "direction": "ltr"
+    },
+    {
+      "code": "ha-ng",
+      "label": "Hausa - Najeriya",
+      "url": "https://digital-health-metrics.github.io/ha-ng/",
+      "direction": "ltr"
+    },
+    {
+      "code": "kn-in",
+      "label": "ಕನ್ನಡ - ಭಾರತ",
+      "url": "https://digital-health-metrics.github.io/kn-in/",
+      "direction": "ltr"
+    },
+    {
+      "code": "mr-in",
+      "label": "मराठी - भारत",
+      "url": "https://digital-health-metrics.github.io/mr-in/",
+      "direction": "ltr"
+    },
+    {
+      "code": "pcm-ng",
+      "label": "Naijá - Naijiria",
+      "url": "https://digital-health-metrics.github.io/pcm-ng/",
+      "direction": "ltr"
+    },
+    {
+      "code": "ta-in",
+      "label": "தமிழ் - இந்தியா",
+      "url": "https://digital-health-metrics.github.io/ta-in/",
+      "direction": "ltr"
+    },
+    {
+      "code": "te-in",
+      "label": "తెలుగు - భారతదేశం",
+      "url": "https://digital-health-metrics.github.io/te-in/",
+      "direction": "ltr"
+    },
+    {
+      "code": "tl-ph",
+      "label": "Tagalog - Pilipinas",
+      "url": "https://digital-health-metrics.github.io/tl-ph/",
+      "direction": "ltr"
+    },
+    {
+      "code": "wuu-cn",
+      "label": "吴语 - 中国",
+      "url": "https://digital-health-metrics.github.io/wuu-cn/",
+      "direction": "ltr"
+    },
+    {
+      "code": "yue-hk",
+      "label": "粵語 - 香港",
+      "url": "https://digital-health-metrics.github.io/yue-hk/",
       "direction": "ltr"
     }
   ],
